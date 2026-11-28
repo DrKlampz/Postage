@@ -1,5 +1,9 @@
 # Postage
 
+## v1.5.19
+
+- New: crests for the window watermark. Pick one from the watermark/emblem list in the Look options: the Horde and Alliance crests, the Alliance lion, Kirin Tor, a Horde symbol, and a crest for every race (Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Orc, Troll, Tauren, Forsaken, Blood Elf, Goblin, Pandaren). The race and faction crests always show in their own colors
+
 ## v1.5.18
 
 - Fixed the new-mail sound always playing the game's whisper sound whatever you picked, for the same reason: a sound file that played without the game confirming it was treated as failed
