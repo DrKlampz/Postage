@@ -1,5 +1,9 @@
 # Postage
 
+## v1.5.21
+
+- New: 20 more sounds to pick for the new-mail alert (cash registers, coins, bells and more). Your saved choice is unchanged
+
 ## v1.5.20
 
 - Changed: the Look options window is roomier, so the controls no longer crowd each other
