@@ -76,12 +76,23 @@ function S.PlayEntry(e)
     return ok and true or false
 end
 
-function S.Play(key)
-    local e = key and Find(key) or S.Current()
-    if not S.PlayEntry(e) then
-        S.PlayEntry(Find("tell"))
-        if e.key == "mine" and P.Print then P.Print("no sound found: save yours as Media\\mysound.ogg or mysound.mp3 in the Postage folder") end
+-- says why nothing is heard when you press "Play it": a file the game does not have (new files need a full restart of the
+-- game, not just a reload) or the game's sound effects switched off
+local function Explain(e, ok)
+    if not P.Print then return end
+    local sfxOff = GetCVar and GetCVar("Sound_EnableSFX") == "0"
+    if not ok then
+        if e.key == "mine" then P.Print("no sound found: save yours as Media\\mysound.ogg or mysound.mp3 in the Postage folder")
+        else P.Print("the game could not play \"" .. tostring(e.name) .. "\". A sound file added while the game was running is only found after you quit and restart the game (a reload is not enough).") end
     end
+    if sfxOff then P.Print("Sound effects are switched off in the game's sound settings, which can keep this silent.") end
+end
+
+function S.Play(key, verbose)
+    local e = key and Find(key) or S.Current()
+    local ok = S.PlayEntry(e)
+    if not ok then S.PlayEntry(Find("tell")) end
+    if verbose or not ok then Explain(e, ok) end
 end
 
 local last = 0

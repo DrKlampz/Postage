@@ -1,5 +1,9 @@
 # Postage
 
+## v1.5.22
+
+- Fixed: when a sound could not be played, the Play it button did nothing and said nothing. It now says why: a sound file the game has not loaded yet (a file added while the game was running is only found after a full restart of the game), or the game's sound effects being switched off
+
 ## v1.5.21
 
 - New: 20 more sounds to pick for the new-mail alert (cash registers, coins, bells and more). Your saved choice is unchanged
