@@ -90,6 +90,11 @@ end
 
 function S.Play(key, verbose)
     local e = key and Find(key) or S.Current()
+    if verbose and P.Print then
+        -- say exactly what is asked of the game, so a silent button can be told apart from a button that does nothing
+        local files = e.files or (e.file and { e.file })
+        P.Print("playing: " .. tostring(e.name) .. (files and (" (" .. MEDIA .. (e.dir or "") .. files[1] .. ")") or (" (game sound " .. tostring(e.kit or e.id) .. ")")))
+    end
     local ok = S.PlayEntry(e)
     if not ok then S.PlayEntry(Find("tell")) end
     if verbose or not ok then Explain(e, ok) end
