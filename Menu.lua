@@ -84,7 +84,20 @@ local function BuildMenu()
         menu.rows[i] = r
     end
     tinsert(UISpecialFrames, "PostagePopupMenu")
+    -- the list belongs to whatever opened it: when that button goes away (the mail window closes, or you switch
+    -- to the Inbox tab) the list goes with it
+    local acc = 0
+    menu:SetScript("OnUpdate", function(self, dt)
+        acc = acc + dt
+        if acc < 0.1 then return end
+        acc = 0
+        local a = self.anchor
+        if a and a.IsVisible and not a:IsVisible() then self:Hide() end
+    end)
 end
+
+function P.HideMenu() if menu and menu:IsShown() then menu:Hide() end end
+P.AddHook("mailClosed", P.HideMenu)
 
 function P.ShowMenu(anchor, entries)
     if not menu then BuildMenu() end

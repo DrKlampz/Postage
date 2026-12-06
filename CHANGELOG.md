@@ -1,5 +1,9 @@
 # Postage
 
+## v1.5.24
+
+- Fixed: the contacts list (Alts, Recently mailed, Guild) stayed on screen after the mail window closed; it now closes with the window, and when you switch to the Inbox tab
+
 ## v1.5.23
 
 - New: the issue window (/issues) has a "Copy for Discord" button: it puts the issues in a message ready to paste into a Discord DM (add-ons cannot reach Discord themselves). Routine records such as a throttled auction house or a sound that played are filed under Notes, not counted as issues
