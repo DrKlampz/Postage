@@ -1,5 +1,9 @@
 # Postage
 
+## v1.5.25
+
+- New: 24 more corner pieces to choose from under Options and looks > Artwork > Corner pieces: Chinese fret, cloud and wave, Celtic knots, scrollwork, flourishes and geometric styles
+
 ## v1.5.24
 
 - Fixed: the contacts list (Alts, Recently mailed, Guild) stayed on screen after the mail window closed; it now closes with the window, and when you switch to the Inbox tab
