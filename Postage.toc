@@ -15,6 +15,7 @@ IssueLog.lua
 Core.lua
 Roster.lua
 Look.lua
+Changelog.lua
 LookSetup.lua
 Menu.lua
 Inbox.lua

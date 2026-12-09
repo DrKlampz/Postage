@@ -1,0 +1,17 @@
+-- Generated from CHANGELOG.md by make_changelog_lua.py. Read by the shared What's new window.
+local C = _G.AddonChangelog or {}
+_G.AddonChangelog = C
+C["Postage"] = {
+    { v = "1.5.25", "Fixed: typing a color code in the color picker's box and pressing Apply gave an error on this client; it now sets the color", "New: 24 more corner pieces to choose from under Options and looks > Artwork > Corner pieces: Chinese fret, cloud and wave, Celtic knots, scrollwork, flourishes and geometric styles" },
+    { v = "1.5.24", "Fixed: the contacts list (Alts, Recently mailed, Guild) stayed on screen after the mail window closed; it now closes with the window, and when you switch to the Inbox tab" },
+    { v = "1.5.23", "New: the issue window (/issues) has a \"Copy for Discord\" button: it puts the issues in a message ready to paste into a Discord DM (add-ons cannot reach Discord themselves). Routine records such as a throttled auction house or a sound that played are filed under Notes, not counted as issues" },
+    { v = "1.5.22", "Fixed: when a sound could not be played, the Play it button did nothing and said nothing. It now says why: a sound file the game has not loaded yet (a file added while the game was running is only found after a full restart of the game), or the game's sound effects being switched off" },
+    { v = "1.5.21", "New: 20 more sounds to pick for the new-mail alert (cash registers, coins, bells and more). Your saved choice is unchanged" },
+    { v = "1.5.20", "Changed: the Look options window is roomier, so the controls no longer crowd each other" },
+    { v = "1.5.19", "New: crests for the window watermark. Pick one from the watermark/emblem list in the Look options: the Horde and Alliance crests, the Alliance lion, Kirin Tor, a Horde symbol, and a crest for every race (Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Orc, Troll, Tauren, Forsaken, Blood Elf, Goblin, Pandaren). The race and faction crests always show in their own colors" },
+    { v = "1.5.18", "Fixed the new-mail sound always playing the game's whisper sound whatever you picked, for the same reason: a sound file that played without the game confirming it was treated as failed" },
+    { v = "1.5.17", "Quick attach: the Jewelcrafting button is now called Gems, and it finds gems the game files under Other trade goods (Malachite, Tigerseye, Moss Agate, Shadowgem, Jade, Lesser Moonstone, Citrine, Aquamarine, pearls and so on). They no longer also show up under Other trade goods.", "Quick attach: the Engineering button also finds parts by name (casings, tubes, bolts, wiring, modulators, blasting powder and similar), not just the ones filed as parts." },
+    { v = "1.5.16", "Personal sounds can be dropped into Media\\\\personal and listed in PersonalSounds.lua; they show up in the same picker (this file and folder are not part of the public release)", "New option: play a sound when new mail arrives (off until you switch it on). Pick from 15 sounds made for Postage, ten of the game's own sounds, or your own file saved as Media\\\\mysound.ogg. Choosing a sound plays it, and there is a Play it button. Find it under New mail sound in the options (Alt-click the minimap button)" },
+    { v = "1.5.15", "Redrawn anarchy symbol with a hand-brushed, worn look" },
+    { v = "1.5.14", "New background symbols: sword, crossed swords, shield, sun and paw print", "The background symbol can now be rotated and mirrored" },
+}
