@@ -114,7 +114,6 @@ end
 
 P.WinLook.Setup({
     title = "Postage",
-    syncDefault = false,
     options = Options,
     media = "Interface\\AddOns\\Postage\\Media\\",
     db = function() return PostageDB end,
