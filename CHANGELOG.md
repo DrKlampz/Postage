@@ -1,5 +1,10 @@
 # Postage
 
+## v1.5.28
+
+- Changed: the quick-attach Cooking button is now called "Cooking: meat, fish and other ingredients". It always picked up every cooking ingredient the game files with the meats (such as Spider Ichor), so the old name "meat and fish" was misleading.
+- The Welcome and What's new windows now wear the same look as the rest of the windows.
+
 ## v1.5.27
 
 - New: Update check: each addon now tells you in chat, once, when a newer version is out. Players running it share their version with guildmates and group members, and anyone with an older copy is told. Nothing is sent to any website.

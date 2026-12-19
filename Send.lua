@@ -427,7 +427,7 @@ local QUICK = {
           return (c == 0 or c == 7) and Any(n, { "sharpening stone", "weightstone", "grinding stone", "whetstone" })
       end },
     { "Fishing: fish and shellfish", "Interface\\Icons\\INV_Misc_Fish_02", function(id, c, s, n) return c == 7 and s == 8 and IsFish(id) and not Any(n, ALCHEMY_MADE) end },
-    { "Cooking: meat and fish", "Interface\\Icons\\INV_Misc_Food_15", function(id, c, s, n) return c == 7 and s == 8 and not Any(n, ALCHEMY_MADE) end },
+    { "Cooking: meat, fish and other ingredients", "Interface\\Icons\\INV_Misc_Food_15", function(id, c, s, n) return c == 7 and s == 8 and not Any(n, ALCHEMY_MADE) end },
     { "Herbalism: herbs", "Interface\\Icons\\INV_Misc_Herb_07", function(id, c, s) return c == 7 and s == 9 end },
     { "Alchemy: potions, elixirs, flasks and what alchemists make", "Interface\\Icons\\INV_Potion_54",
       function(id, c, s, n)
