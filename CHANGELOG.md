@@ -1,5 +1,9 @@
 # Postage
 
+## v1.5.29
+
+- Fixed: characters with two-part names (like Dr Flamel) are now handled in the update check, so you are never mistaken for someone else, and the issue report's Discord text shows your whole name.
+
 ## v1.5.28
 
 - Changed: the quick-attach Cooking button is now called "Cooking: meat, fish and other ingredients". It always picked up every cooking ingredient the game files with the meats (such as Spider Ichor), so the old name "meat and fish" was misleading.
